@@ -1,2 +1,4 @@
-# consistency-beats-intensity
-Why consistent effort matters more than bursts of work.
+Big efforts are exciting.
+Small daily efforts are effective.
+
+Security skills grow through consistency, not intensity
